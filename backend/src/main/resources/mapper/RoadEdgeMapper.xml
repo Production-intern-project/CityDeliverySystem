@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.city.delivery.mapper.RoadEdgeMapper">
+
+    <select id="selectByFromNode" resultType="com.city.delivery.entity.RoadEdge">
+        SELECT * FROM road_edge WHERE from_node = #{fromNode} AND deleted = 0
+    </select>
+
+</mapper>

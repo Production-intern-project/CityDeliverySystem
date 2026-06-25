@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="80px" height="80px" viewBox="0 0 80 80" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 57 (83077) - https://sketch.com -->
+    <title>tab1_top</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="0%" y1="0%" x2="100%" y2="0%" id="linearGradient-1">
+            <stop stop-color="#FF2C4C" offset="0%"></stop>
+            <stop stop-color="#FF2C4C" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="iPhone-8" transform="translate(-235.000000, -1097.000000)" fill="url(#linearGradient-1)" fill-rule="nonzero">
+            <g id="tab1_top拷贝" transform="translate(235.000000, 1097.000000)">
+                <path d="M40,78 C19.013,78 2,60.987 2,40 C2,19.013 19.013,2 40,2 C60.987,2 78,19.013 78,40 C78,60.987 60.987,78 40,78 Z M36,61 C36,62.657 37.343,64 39,64 L40,64 C41.657,64 43,62.657 43,61 L43,56.063 L36,56.063 L36,61 Z M58,36 L42,19 C39.917,17.716 38,19 38,19 L21,36 C19.395,38.047 21,40 21,40 C23.354,41.906 26,40 26,40 L36,30 L36,51.063 L43,51.063 L43,30 L53,40 C55.572,42.179 57,41 57,41 C60.773,39.162 58,36 58,36 Z" id="形状"></path>
+            </g>
+        </g>
+    </g>
+</svg>

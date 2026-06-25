@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.city.delivery.mapper.BuildingMapper">
+
+    <select id="selectByType" resultType="com.city.delivery.entity.Building">
+        SELECT * FROM building WHERE type = #{type} AND deleted = 0
+    </select>
+
+    <select id="selectWarehouses" resultType="com.city.delivery.entity.Building">
+        SELECT * FROM building WHERE is_warehouse = 1 AND deleted = 0
+    </select>
+
+    <select id="selectNearestBuilding" resultType="com.city.delivery.entity.Building">
+        SELECT * FROM building WHERE deleted = 0
+        ORDER BY ABS(x - #{x}) + ABS(y - #{y}) ASC LIMIT 1
+    </select>
+
+</mapper>
